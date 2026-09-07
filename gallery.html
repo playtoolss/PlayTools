@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="Галерея PlayTools — фотографии проекта.">
+  <title>Галерея — PlayTools</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2395ff6b'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-size='34'%3E📸%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/styles/main.css">
+  <link rel="stylesheet" href="assets/styles/gallery.css">
+  <script src="assets/scripts/gallery.js" defer></script>
+</head>
+<body class="gallery-page">
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">P</span><span>PlayTools</span>
+      </a>
+      <nav class="gallery-nav" aria-label="Навигация галереи">
+        <a href="index.html">← На главную</a>
+        <a class="nav-cta" href="index.html#games">Игры</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="gallery-hero">
+      <div class="shell gallery-hero-grid gallery-hero-grid--simple">
+        <div data-reveal class="is-visible">
+          <span class="eyebrow"><span class="status-dot"></span> PlayTools</span>
+          <h1>Галерея</h1>
+          <p>Фотографии проекта.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section">
+      <div class="shell">
+        <div class="gallery-grid">
+          <a class="gallery-item gallery-item--tall" href="assets/images/memes/makar-01.png" data-gallery-item data-caption="Фото 01">
+            <img src="assets/images/memes/makar-01.png" alt="Фото 01 из галереи PlayTools" loading="eager"><span><b>01</b> фото</span>
+          </a>
+          <a class="gallery-item" href="assets/images/memes/makar-02.png" data-gallery-item data-caption="Фото 02">
+            <img src="assets/images/memes/makar-02.png" alt="Фото 02 из галереи PlayTools" loading="lazy"><span><b>02</b> фото</span>
+          </a>
+          <a class="gallery-item" href="assets/images/memes/makar-03.png" data-gallery-item data-caption="Фото 03">
+            <img src="assets/images/memes/makar-03.png" alt="Фото 03 из галереи PlayTools" loading="lazy"><span><b>03</b> фото</span>
+          </a>
+          <a class="gallery-item gallery-item--wide" href="assets/images/memes/makar-09.png" data-gallery-item data-caption="Фото 04">
+            <img src="assets/images/memes/makar-09.png" alt="Фото 04 из галереи PlayTools" loading="lazy"><span><b>04</b> фото</span>
+          </a>
+          <a class="gallery-item" href="assets/images/memes/makar-04.png" data-gallery-item data-caption="Фото 05">
+            <img src="assets/images/memes/makar-04.png" alt="Фото 05 из галереи PlayTools" loading="lazy"><span><b>05</b> фото</span>
+          </a>
+          <a class="gallery-item gallery-item--tall" href="assets/images/memes/makar-08.png" data-gallery-item data-caption="Фото 06">
+            <img src="assets/images/memes/makar-08.png" alt="Фото 06 из галереи PlayTools" loading="lazy"><span><b>06</b> фото</span>
+          </a>
+          <a class="gallery-item" href="assets/images/memes/makar-05.png" data-gallery-item data-caption="Фото 07">
+            <img src="assets/images/memes/makar-05.png" alt="Фото 07 из галереи PlayTools" loading="lazy"><span><b>07</b> фото</span>
+          </a>
+          <a class="gallery-item" href="assets/images/memes/makar-06.png" data-gallery-item data-caption="Фото 08">
+            <img src="assets/images/memes/makar-06.png" alt="Фото 08 из галереи PlayTools" loading="lazy"><span><b>08</b> фото</span>
+          </a>
+          <a class="gallery-item gallery-item--wide" href="assets/images/memes/makar-07.png" data-gallery-item data-caption="Фото 09">
+            <img src="assets/images/memes/makar-07.png" alt="Фото 09 из галереи PlayTools" loading="lazy"><span><b>09</b> фото</span>
+          </a>
+          <a class="gallery-item" href="assets/images/memes/makar-10.png" data-gallery-item data-caption="Фото 10">
+            <img src="assets/images/memes/makar-10.png" alt="Фото 10 из галереи PlayTools" loading="lazy"><span><b>10</b> фото</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Закрыть">×</button>
+    <img id="lightboxImage" alt="">
+    <p id="lightboxCaption"></p>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand brand--footer" href="index.html"><span class="brand-mark" aria-hidden="true">P</span><span>PlayTools</span></a>
+      <p>Фотографии проекта.</p>
+      <div class="footer-links"><a href="index.html#games">Игры</a><a href="index.html">Главная</a></div>
+    </div>
+  </footer>
+</body>
+</html>
